@@ -1,0 +1,12 @@
+{
+  "id": "zenodo_23635490",
+  "cid": "zenodo:23635490",
+  "format": "table",
+  "n_selected": 2176,
+  "n_ok": 2176,
+  "n_fail": 0,
+  "subjects": 68,
+  "hours": 49.518,
+  "rt_all": true,
+  "converter_commit": "451bba8c48"
+}

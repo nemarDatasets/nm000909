@@ -1,0 +1,76 @@
+# [MIRROR] Tufts fNIRS Mental Workload Dataset (whole_data mirror)
+
+Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+
+## Dataset type: derivative
+
+- Preprocessed/epoched as released by the depositor: this copy converts the released derivative files, not a raw recording. Zenodo record: 'Unmodified mirror of the preprocessed data of the Tufts fNIRS Mental Workload Dataset'. Paper section 4.3 / App. C.5: dual-slope changes of HbO/HbR computed from frequency-domain intensity and phase (ISS Imagent, 690/830 nm, 110 MHz), each series band-pass filtered (3rd-order zero-phase Butterworth, 0.001-0.2 Hz); Fig. C.2: 'only the task periods (trials 1-40) were pre-processed'. Each file stacks the 16 n-back blocks of 426 samples without the rest periods between them; each block is written as its own run (the gaps are not in the release). The raw Imagent recordings are not in this mirror.
+- dataset_description.json therefore says DatasetType "derivative", with this statement in GeneratedBy.
+- Each released epoch (trial segment) is its own run (sidecar RecordingType "epoched"); epochs are separate segments, they were not joined, and the time between them is not in the release.
+
+## Source
+
+- Repository: zenodo (zenodo:23635490)
+- Dataset DOI: https://doi.org/10.5281/zenodo.23635491
+- Also cited: https://tufts-hci-lab.github.io/code_and_datasets/fNIRS2MW.html
+- URL: https://zenodo.org/doi/10.5281/zenodo.23635490
+- Creators (repository metadata): Huang, Zhe; Wang, Liang; Blaney, Giles; Slaughter, Christopher; McKeon, Devon; Zhou, Ziyu; Jacob, Robert; Hughes, Michael C.
+- Publication year: 2026
+- Licence stated by the source: CC-BY-4.0
+
+## Contents of this copy
+
+- Recordings converted: 2176 of 2176 selected (table files in the release); subjects: 68; total duration: 49.518 h.
+- fNIRS recording files found by the census, by format: {'table': 68}. Only the table files were converted.
+- Other files in the release, not converted (file type: count, from the census inventory): {'': 1}. They stay available from the source repository.
+- Nothing else is in the release (whole_data.zip holds only the 68 csv files). Demographics, task performance, NASA-TLX, the sliding-window data and the raw recordings are on the original host (tufts.app.box.com), not in this mirror.
+- Tasks (BIDS task labels): nback.
+- Device (census): ISS Imagent (frequency-domain).
+- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWHBO': 4352, 'NIRSCWHBR': 4352}. channels.tsv units are n/a unless the SNIRF file states a dataUnit or the Data provenance section below gives the unit.
+
+## Participants
+
+- participants.tsv lists the 68 converted subjects. No per-subject demographic table was found in the release, so only participant_id is given.
+
+## Conversion
+
+- Epoch-only release files (each epoch written as its own run) were written to SNIRF 1.1. Hemoglobin columns became processed channels (SNIRF dataType 99999 with dataTypeLabel HbO/HbR; BIDS types NIRSCWHBO/NIRSCWHBR); values are unchanged. Each forehead dual-slope probe is written as one pseudo source-detector pair: AB = S1_D1, CD = S2_D2. A dual-slope value combines 2 sources and 2 detectors (paper Fig. C.1: S1 D1 D2 S2 at 25/10/25 mm), so these indices are not single optodes and no positions are written. The release does not say which of AB/CD is the left or the right probe. The two optical data types (Hb from AC intensity, Hb from phase) are separate runs: acq-intensity and acq-phase of the same block hold the same time samples; no positions are stored (optodes n/a). Event codes from the marker (or Task) column became stim groups.
+- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
+- No signal was filtered, resampled, cropped or rescaled by this conversion (the released files are already processed by the depositor, see Dataset type). The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
+- 2176 of 2176 converted files open with mne.io.read_raw_snirf (MNE-Python).
+- Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
+- Notes from the readers: column set 'intensity' of the table in this run (one run per block and column set); column set 'phase' of the table in this run (one run per block and column set); event: one per run covering the whole block, trial_type = the label value; one task block per run: the table stacks the blocks back to back without a time column and a new block starts where the label column changes; time = sample index / 5.2 Hz from the first sample of the block (dataset website https://tufts-hci-lab.github.io/code_and_datasets/fNIRS2MW.html: 'All measurements are recorded at a regular sampling rate of 5.2 Hz'; paper section 4.3: 'for each subject we have a multivariate fNIRS time-series recorded at 5.2 Hz'); the samples between blocks are not in the release, so blocks are separate runs and never joined; probe wavelengths [690.0, 830.0] nm (hemoglobin-only source file) from stated by the associated paper (Huang et al., The Tufts fNIRS Mental Workload Dataset & Benchmark for Brain-Computer Interfaces that Generalize, NeurIPS 2021 Datasets and Benchmarks Track, sec); stimulus names mapped to one spelling per trigger code (dataset config trial_type_map).
+
+## Data provenance
+
+Acquisition facts that the recording files do not state, with where each value comes from. Confidence: stated (the release), paper (associated paper), device-spec (manufacturer specification of the named model), software-convention (documented export convention of the software that wrote the files), derived-from-data (a test on the data).
+
+| Fact | Value | Source | Quote | Confidence |
+|---|---|---|---|---|
+| Wavelengths (nm) | 690.0, 830.0 | Huang et al., The Tufts fNIRS Mental Workload Dataset & Benchmark for Brain-Computer Interfaces that Generalize, NeurIPS 2021 Datasets and Benchmarks Track, ... | Raw FD-NIRS measurements contain temporal traces of alternating-current intensity (I; units: 1/mm2) and changes in phase (phi; units: rad) at two wavelengths (690 and 830 nm), using a 110 MHz modulation frequency. | paper |
+| Hemoglobin unit | uM | dataset website named by the Zenodo record's source (https://tufts-hci-lab.github.io/code_and_datasets/fNIRS2MW.html); paper section 4.3 | The units of each measurement are (change in) micro-moles of (oxy-/deoxy-)hemoglobin per liter of tissue. -- paper: 'we can recover time traces of dynamic changes in oxyhemoglobin (dHbO; units: umol/L) and deoxyhemoglobin (dHbR; units: umol/L)' | stated |
+| Sampling frequency (Hz) | 5.2 | dataset website (https://tufts-hci-lab.github.io/code_and_datasets/fNIRS2MW.html); paper section 4.3 | All measurements are recorded at a regular sampling rate of 5.2 Hz. | stated |
+| Device | ISS Imagent frequency-domain NIRS, two custom linear symmetric dual-slope for... | paper section 4.3 and App. C.2 (URL above) | We used an Imagent frequency-domain (FD) NIRS instrument manufactured by ISS (Champaign, IL, USA). Two custom probes (right and left) were secured to the subject's forehead via a removable headband (Fig. 1a, C.1). The probe used a recent linear symmetric dual-slope (DS) sensor design | paper |
+| Channel kinds | dual-slope HbO and HbR changes per probe (AB, CD), each from AC intensity (I)... | dataset website (column legend) and paper section 4.3 / App. C.5 | There are 8 measurement columns ... AB_I_O, AB_PHI_O, AB_I_DO, AB_PHI_DO CD_I_O, CD_PHI_O, CD_I_DO, CD_PHI_DO ... which sensor location on the forehead was used (AB or CD) which optical measurement type was used (I = intensity, PHI= phase) -- paper: 'each univariate time-series was bandpass filtered using a 3rd-order zero-phase Butterworth filter, retaining 0.001-0.2 Hz' | stated |
+| Channel layout | 2 dual-slope sets (AB, CD) written as pseudo pairs S1_D1 and S2_D2; no optode... | paper App. C.2, Figure C.1 | Figure C.1: Left: Schematic of functional near-infrared spectroscopy probe. Sources labeled S; detectors labeled D. (S1 D1 D2 S2; 25MM 10MM 25MM) | paper |
+| Path length | sd_distance_mm=[25, 35]; dpf=None | paper App. C.2 Figure C.1 and App. C.5 | S1 D1 D2 S2 with 25 mm, 10 mm, 25 mm spacing; 'an absolute absorption coefficient of mu_a = 0.01 1/mm and an absolute reduced scattering coefficient of mu_s' = 1 1/mm were assumed for each wavelength' | paper |
+
+- Sampling frequency (Hz): the csv files have no time column; every n-back block holds 426 samples (all 68 files x 16 blocks), 426 / 5.2 = 81.9 s, consistent with the stated 80-s block of 40 two-second trials
+- Channel layout: the release does not say which of AB/CD is the left or right probe
+- Path length: dual-slope: the Hb changes come from the slope over the short (25 mm) and long (35 mm) source-detector distances, not from a DPF
+
+## Known issues
+
+- The associated paper (NeurIPS 2021 Datasets and Benchmarks Track) has no DOI; it is linked by URL.
+- Which probe (AB or CD) is on the left or right forehead is not stated in the release.
+- Values were band-pass filtered (0.001-0.2 Hz) by the depositors before release; whether the filter ran on the whole session or on each block is not stated.
+
+## Optode positions
+
+- The converted recording files carry no optode positions. Probe layouts or positions kept in other files of the release (for example probeInfo.mat or layout files) are not converted; optodes.tsv lists the optodes with n/a coordinates.
+
+## Events
+
+- 2176 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
+- One event per run covering the whole n-back block (onset 0, duration 426 samples / 5.2 Hz = 81.92 s), trial_type = the block's n-back level from the release's per-row label column (0-3 -> 0-back ... 3-back). Every file holds the same 16-block order 0,1,2,3,1,2,3,0,2,3,0,1,3,0,1,2 (paper Fig. C.3 Latin square). Trial-level onsets (digits every 2 s), responses and the beeps/instructions/rests between blocks are not in this release.
+
