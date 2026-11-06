@@ -1,0 +1,81 @@
+{
+ "id": "zenodo_23635490",
+ "qc_version": "qc-1",
+ "tree": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/work/zenodo_23635490/bids",
+ "n_recordings": 2176,
+ "n_read": 2176,
+ "read_errors": [],
+ "by_type": {
+  "hbo": {
+   "recordings": 2176,
+   "verdict": "OK",
+   "verdict_counts": {
+    "OK": 2176
+   },
+   "reasons": {},
+   "units_channels_tsv": {
+    "uM": 4352
+   },
+   "units_snirf": {
+    "uM": 4352
+   },
+   "median_channel_sd_p50": 0.516771,
+   "median_channel_sd_range": [
+    0.121503,
+    23.0468
+   ],
+   "median_level_p50": 0.0833925,
+   "magnitude_suggests": {},
+   "flag_examples": []
+  },
+  "hbr": {
+   "recordings": 2176,
+   "verdict": "OK",
+   "verdict_counts": {
+    "OK": 2176
+   },
+   "reasons": {},
+   "units_channels_tsv": {
+    "uM": 4352
+   },
+   "units_snirf": {
+    "uM": 4352
+   },
+   "median_channel_sd_p50": 0.223338,
+   "median_channel_sd_range": [
+    0.0547669,
+    30.8224
+   ],
+   "median_level_p50": -0.031649,
+   "magnitude_suggests": {},
+   "flag_examples": []
+  }
+ },
+ "sampling": {
+  "sfreq_sidecar": {
+   "5.2": 2176
+  },
+  "n_mismatch_gt1pct": 0,
+  "max_rel_err": 0.0,
+  "time_unit": {
+   "s": 2176
+  },
+  "n_time_not_increasing": 0,
+  "n_time_gaps": 0,
+  "n_duration_mismatch": 0,
+  "examples": []
+ },
+ "events": {
+  "recordings_with_events_tsv": 2176,
+  "events_total": 2176,
+  "n_nonnumeric_onset": 0,
+  "n_before_start": 0,
+  "n_after_end": 0,
+  "n_end_after_recording": 0,
+  "recordings_units_suspect": {},
+  "examples_outside": []
+ },
+ "problems": [],
+ "verdict": "OK",
+ "seconds": 86.7
+}

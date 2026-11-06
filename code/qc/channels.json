@@ -1,0 +1,308 @@
+{
+ "id": "zenodo_23635490",
+ "qc_version": "qc-1",
+ "n_recordings": 2176,
+ "n_read": 2176,
+ "channels_per_recording": {
+  "4": 2176
+ },
+ "n_subjects": 68,
+ "recordings_per_subject": {
+  "32": 68
+ },
+ "channels_per_subject_max": {
+  "4": 68
+ },
+ "sources_used": {
+  "2": 2176
+ },
+ "detectors_used": {
+  "2": 2176
+ },
+ "sd_pairs": {
+  "2": 2176
+ },
+ "wavelengths": {
+  "690,830": 2176
+ },
+ "channel_types_total": {
+  "hbo": 4352,
+  "hbr": 4352
+ },
+ "channel_type_sets": {
+  "hbo:2,hbr:2": 2176
+ },
+ "short_pairs": {
+  "0": 2176
+ },
+ "short_how": {
+  "3D distance < 15 mm": 2176
+ },
+ "layout_signatures": 1,
+ "layout_main_share": 1.0,
+ "outlier_recordings": [
+  {
+   "file": "sub-13/nirs/sub-13_task-nback_acq-phase_run-2_nirs.snirf",
+   "subject": "13",
+   "why": [
+    "signal SD outlier (z=3.68)"
+   ]
+  },
+  {
+   "file": "sub-23/nirs/sub-23_task-nback_acq-intensity_run-10_nirs.snirf",
+   "subject": "23",
+   "why": [
+    "signal SD outlier (z=-3.51)"
+   ]
+  },
+  {
+   "file": "sub-36/nirs/sub-36_task-nback_acq-intensity_run-10_nirs.snirf",
+   "subject": "36",
+   "why": [
+    "signal SD outlier (z=-3.74)"
+   ]
+  },
+  {
+   "file": "sub-36/nirs/sub-36_task-nback_acq-intensity_run-11_nirs.snirf",
+   "subject": "36",
+   "why": [
+    "signal SD outlier (z=-3.62)"
+   ]
+  },
+  {
+   "file": "sub-36/nirs/sub-36_task-nback_acq-intensity_run-9_nirs.snirf",
+   "subject": "36",
+   "why": [
+    "signal SD outlier (z=-3.71)"
+   ]
+  },
+  {
+   "file": "sub-52/nirs/sub-52_task-nback_acq-intensity_run-1_nirs.snirf",
+   "subject": "52",
+   "why": [
+    "signal SD outlier (z=3.53)"
+   ]
+  },
+  {
+   "file": "sub-63/nirs/sub-63_task-nback_acq-intensity_run-5_nirs.snirf",
+   "subject": "63",
+   "why": [
+    "signal SD outlier (z=4.11)"
+   ]
+  },
+  {
+   "file": "sub-63/nirs/sub-63_task-nback_acq-phase_run-12_nirs.snirf",
+   "subject": "63",
+   "why": [
+    "signal SD outlier (z=4.12)"
+   ]
+  },
+  {
+   "file": "sub-63/nirs/sub-63_task-nback_acq-phase_run-5_nirs.snirf",
+   "subject": "63",
+   "why": [
+    "signal SD outlier (z=4.06)"
+   ]
+  },
+  {
+   "file": "sub-86/nirs/sub-86_task-nback_acq-phase_run-10_nirs.snirf",
+   "subject": "86",
+   "why": [
+    "signal SD outlier (z=8.53)"
+   ]
+  },
+  {
+   "file": "sub-86/nirs/sub-86_task-nback_acq-phase_run-11_nirs.snirf",
+   "subject": "86",
+   "why": [
+    "signal SD outlier (z=9.19)"
+   ]
+  },
+  {
+   "file": "sub-86/nirs/sub-86_task-nback_acq-phase_run-12_nirs.snirf",
+   "subject": "86",
+   "why": [
+    "signal SD outlier (z=10.69)"
+   ]
+  },
+  {
+   "file": "sub-86/nirs/sub-86_task-nback_acq-phase_run-13_nirs.snirf",
+   "subject": "86",
+   "why": [
+    "signal SD outlier (z=11.29)"
+   ]
+  },
+  {
+   "file": "sub-86/nirs/sub-86_task-nback_acq-phase_run-14_nirs.snirf",
+   "subject": "86",
+   "why": [
+    "signal SD outlier (z=10.77)"
+   ]
+  },
+  {
+   "file": "sub-86/nirs/sub-86_task-nback_acq-phase_run-15_nirs.snirf",
+   "subject": "86",
+   "why": [
+    "signal SD outlier (z=11.57)"
+   ]
+  },
+  {
+   "file": "sub-86/nirs/sub-86_task-nback_acq-phase_run-16_nirs.snirf",
+   "subject": "86",
+   "why": [
+    "signal SD outlier (z=11.55)"
+   ]
+  },
+  {
+   "file": "sub-86/nirs/sub-86_task-nback_acq-phase_run-2_nirs.snirf",
+   "subject": "86",
+   "why": [
+    "signal SD outlier (z=6.88)"
+   ]
+  },
+  {
+   "file": "sub-86/nirs/sub-86_task-nback_acq-phase_run-5_nirs.snirf",
+   "subject": "86",
+   "why": [
+    "signal SD outlier (z=5.91)"
+   ]
+  },
+  {
+   "file": "sub-86/nirs/sub-86_task-nback_acq-phase_run-7_nirs.snirf",
+   "subject": "86",
+   "why": [
+    "signal SD outlier (z=6.83)"
+   ]
+  },
+  {
+   "file": "sub-86/nirs/sub-86_task-nback_acq-phase_run-8_nirs.snirf",
+   "subject": "86",
+   "why": [
+    "signal SD outlier (z=7.26)"
+   ]
+  },
+  {
+   "file": "sub-86/nirs/sub-86_task-nback_acq-phase_run-9_nirs.snirf",
+   "subject": "86",
+   "why": [
+    "signal SD outlier (z=8.78)"
+   ]
+  },
+  {
+   "file": "sub-91/nirs/sub-91_task-nback_acq-phase_run-10_nirs.snirf",
+   "subject": "91",
+   "why": [
+    "signal SD outlier (z=7.51)"
+   ]
+  },
+  {
+   "file": "sub-91/nirs/sub-91_task-nback_acq-phase_run-11_nirs.snirf",
+   "subject": "91",
+   "why": [
+    "signal SD outlier (z=7.21)"
+   ]
+  },
+  {
+   "file": "sub-91/nirs/sub-91_task-nback_acq-phase_run-12_nirs.snirf",
+   "subject": "91",
+   "why": [
+    "signal SD outlier (z=10.0)"
+   ]
+  },
+  {
+   "file": "sub-91/nirs/sub-91_task-nback_acq-phase_run-13_nirs.snirf",
+   "subject": "91",
+   "why": [
+    "signal SD outlier (z=6.83)"
+   ]
+  },
+  {
+   "file": "sub-91/nirs/sub-91_task-nback_acq-phase_run-1_nirs.snirf",
+   "subject": "91",
+   "why": [
+    "signal SD outlier (z=6.83)"
+   ]
+  },
+  {
+   "file": "sub-91/nirs/sub-91_task-nback_acq-phase_run-2_nirs.snirf",
+   "subject": "91",
+   "why": [
+    "signal SD outlier (z=7.33)"
+   ]
+  },
+  {
+   "file": "sub-91/nirs/sub-91_task-nback_acq-phase_run-3_nirs.snirf",
+   "subject": "91",
+   "why": [
+    "signal SD outlier (z=7.77)"
+   ]
+  },
+  {
+   "file": "sub-91/nirs/sub-91_task-nback_acq-phase_run-4_nirs.snirf",
+   "subject": "91",
+   "why": [
+    "signal SD outlier (z=7.17)"
+   ]
+  },
+  {
+   "file": "sub-91/nirs/sub-91_task-nback_acq-phase_run-5_nirs.snirf",
+   "subject": "91",
+   "why": [
+    "signal SD outlier (z=8.52)"
+   ]
+  },
+  {
+   "file": "sub-91/nirs/sub-91_task-nback_acq-phase_run-6_nirs.snirf",
+   "subject": "91",
+   "why": [
+    "signal SD outlier (z=7.76)"
+   ]
+  },
+  {
+   "file": "sub-91/nirs/sub-91_task-nback_acq-phase_run-7_nirs.snirf",
+   "subject": "91",
+   "why": [
+    "signal SD outlier (z=7.22)"
+   ]
+  },
+  {
+   "file": "sub-91/nirs/sub-91_task-nback_acq-phase_run-8_nirs.snirf",
+   "subject": "91",
+   "why": [
+    "signal SD outlier (z=7.7)"
+   ]
+  },
+  {
+   "file": "sub-91/nirs/sub-91_task-nback_acq-phase_run-9_nirs.snirf",
+   "subject": "91",
+   "why": [
+    "signal SD outlier (z=7.33)"
+   ]
+  },
+  {
+   "file": "sub-97/nirs/sub-97_task-nback_acq-intensity_run-3_nirs.snirf",
+   "subject": "97",
+   "why": [
+    "signal SD outlier (z=-3.55)"
+   ]
+  }
+ ],
+ "n_outlier_recordings": 35,
+ "outlier_subjects": [],
+ "channel_stats_overall": {
+  "n_channels_total": 8704,
+  "pct_channels_flat_gt50": 0.0,
+  "pct_channels_nan_gt50": 0.0,
+  "pct_channels_saturated_gt5": 0.0,
+  "sci_median_of_recordings": null,
+  "cardiac_frac_median_of_recordings": 2.37237e-10,
+  "note": "cardiac_frac = Welch power 0.8-1.8 Hz / power 0.01-min(fs/2,5) Hz per channel (None when fs <= 3.6 Hz); SCI = correlation of the two wavelengths band-passed 0.7-1.5 Hz per source-detector pair (raw/OD only)."
+ },
+ "layout_flags": [],
+ "layout_verdict": "CONSISTENT",
+ "plots": [
+  "channels_distribution.png",
+  "channels_quality.png",
+  "channels_sd_heatmap.png"
+ ]
+}

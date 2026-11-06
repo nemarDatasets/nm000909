@@ -74,3 +74,9 @@ Acquisition facts that the recording files do not state, with where each value c
 - 2176 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
 - One event per run covering the whole n-back block (onset 0, duration 426 samples / 5.2 Hz = 81.92 s), trial_type = the block's n-back level from the release's per-row label column (0-3 -> 0-back ... 3-back). Every file holds the same 16-block order 0,1,2,3,1,2,3,0,2,3,0,1,3,0,1,2 (paper Fig. C.3 Latin square). Trial-level onsets (digits every 2 s), responses and the beeps/instructions/rests between blocks are not in this release.
 
+## Source data, code and quality checks (version 1.0.1)
+
+- sourcedata/zenodo_23635490/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
+- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
+- code/qc/: unit check OK; channel layout CONSISTENT, 35 outlier recordings.

@@ -1,0 +1,94 @@
+{
+ "reader": "epochs",
+ "list_archive_members": [
+  "whole_data.zip"
+ ],
+ "include_regex": "whole_data\\.zip!whole_data/sub_\\d+\\.csv$",
+ "exclude_regex": "__MACOSX|/\\._",
+ "subject_regex": "/sub_(\\d+)\\.csv$",
+ "subjects_expected": 68,
+ "subjects_evidence": "68 files whole_data/sub_<N>.csv (N = 1 ... 97, not contiguous); paper: '68 recommended; 87 total' participants, the preprocessed release holds the 68 eligible ones",
+ "task": "nback",
+ "task_source": "paper (NeurIPS 2021 Datasets and Benchmarks, App. C.3): 'Each subject then completed 16 blocks of n-back trials; each block contained 40 consecutive trials at the same value of n, fixed to 0, 1, 2, or 3'",
+ "epochs": {
+  "source": "label_blocks",
+  "label_col": "label",
+  "fs": 5.2,
+  "fs_source": "dataset website https://tufts-hci-lab.github.io/code_and_datasets/fNIRS2MW.html: 'All measurements are recorded at a regular sampling rate of 5.2 Hz'; paper section 4.3: 'for each subject we have a multivariate fNIRS time-series recorded at 5.2 Hz'",
+  "unit": "uM",
+  "unit_source": "dataset website: 'The units of each measurement are (change in) micro-moles of (oxy-/deoxy-)hemoglobin per liter of tissue'; paper section 4.3: 'dHbO; units: umol/L'",
+  "expected_block_samples": 426,
+  "column_sets": {
+   "intensity": {
+    "AB_I_O": [
+     "HbO",
+     1,
+     1
+    ],
+    "AB_I_DO": [
+     "HbR",
+     1,
+     1
+    ],
+    "CD_I_O": [
+     "HbO",
+     2,
+     2
+    ],
+    "CD_I_DO": [
+     "HbR",
+     2,
+     2
+    ]
+   },
+   "phase": {
+    "AB_PHI_O": [
+     "HbO",
+     1,
+     1
+    ],
+    "AB_PHI_DO": [
+     "HbR",
+     1,
+     1
+    ],
+    "CD_PHI_O": [
+     "HbO",
+     2,
+     2
+    ],
+    "CD_PHI_DO": [
+     "HbR",
+     2,
+     2
+    ]
+   }
+  },
+  "columns_source": "dataset website: 'AB_I_O, AB_PHI_O, AB_I_DO, AB_PHI_DO CD_I_O, CD_PHI_O, CD_I_DO, CD_PHI_DO ... which sensor location on the forehead was used (AB or CD) which optical measurement type was used (I = intensity, PHI = phase)'; O = oxy-, DO = deoxy-hemoglobin",
+  "entities": {
+   "run": "{block}",
+   "acq": "{set}"
+  }
+ },
+ "trial_type_map": {
+  "0": "0-back",
+  "1": "1-back",
+  "2": "2-back",
+  "3": "3-back"
+ },
+ "events_note": "One event per run covering the whole n-back block (onset 0, duration 426 samples / 5.2 Hz = 81.92 s), trial_type = the block's n-back level from the release's per-row label column (0-3 -> 0-back ... 3-back). Every file holds the same 16-block order 0,1,2,3,1,2,3,0,2,3,0,1,3,0,1,2 (paper Fig. C.3 Latin square). Trial-level onsets (digits every 2 s), responses and the beeps/instructions/rests between blocks are not in this release.",
+ "layout_note": "Each forehead dual-slope probe is written as one pseudo source-detector pair: AB = S1_D1, CD = S2_D2. A dual-slope value combines 2 sources and 2 detectors (paper Fig. C.1: S1 D1 D2 S2 at 25/10/25 mm), so these indices are not single optodes and no positions are written. The release does not say which of AB/CD is the left or the right probe. The two optical data types (Hb from AC intensity, Hb from phase) are separate runs: acq-intensity and acq-phase of the same block hold the same time samples.",
+ "dataset_type": "derivative",
+ "dataset_type_note": "Zenodo record: 'Unmodified mirror of the preprocessed data of the Tufts fNIRS Mental Workload Dataset'. Paper section 4.3 / App. C.5: dual-slope changes of HbO/HbR computed from frequency-domain intensity and phase (ISS Imagent, 690/830 nm, 110 MHz), each series band-pass filtered (3rd-order zero-phase Butterworth, 0.001-0.2 Hz); Fig. C.2: 'only the task periods (trials 1-40) were pre-processed'. Each file stacks the 16 n-back blocks of 426 samples without the rest periods between them; each block is written as its own run (the gaps are not in the release). The raw Imagent recordings are not in this mirror.",
+ "not_converted_note": "Nothing else is in the release (whole_data.zip holds only the 68 csv files). Demographics, task performance, NASA-TLX, the sliding-window data and the raw recordings are on the original host (tufts.app.box.com), not in this mirror.",
+ "paper_doi": "none",
+ "references": [
+  "https://tufts-hci-lab.github.io/code_and_datasets/fNIRS2MW.html"
+ ],
+ "known_issues": [
+  "The associated paper (NeurIPS 2021 Datasets and Benchmarks Track) has no DOI; it is linked by URL.",
+  "Which probe (AB or CD) is on the left or right forehead is not stated in the release.",
+  "Values were band-pass filtered (0.001-0.2 Hz) by the depositors before release; whether the filter ran on the whole session or on each block is not stated."
+ ],
+ "paper_url": "https://datasets-benchmarks-proceedings.neurips.cc/paper/2021/file/bd686fd640be98efaae0091fa301e613-Paper-round2.pdf"
+}
