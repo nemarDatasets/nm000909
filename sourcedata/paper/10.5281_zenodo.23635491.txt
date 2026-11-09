@@ -1,0 +1,26 @@
+# Plain text of the repository record: Huang, Zhe (first author) (2026). [MIRROR] Tufts fNIRS Mental Workload Dataset (whole_data mirror). https://doi.org/10.5281/zenodo.23635491
+# Source of this copy: https://api.datacite.org/dois/10.5281%2Fzenodo.23635491 (version n/a), retrieved 2026-11-08T15:32:21Z; source sha256 e4e687f207a225701737fa1a4cbffec1b7936fe37db2390abcb746f93b6c32cb.
+# Licence of this copy: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed.
+# Converted to plain text by the facts lane (html). Spans that the privacy screen of this deposit flags (dates, e-mail addresses, phone numbers, identifier labels, pseudonymised codes) are replaced by "[screened]"; the text is otherwise as extracted.
+
+## record
+
+Title: [MIRROR] Tufts fNIRS Mental Workload Dataset (whole_data mirror)
+
+Creators: Huang, Zhe; Wang, Liang; Blaney, Giles; Slaughter, Christopher; McKeon, Devon; Zhou, Ziyu; Jacob, Robert; Hughes, Michael C.
+
+Publisher: Zenodo; publication year 2026; DOI 10.5281/zenodo.23635491; version None
+
+## record > rights
+
+Rights: Creative Commons Attribution 4.0 International https://creativecommons.org/licenses/by/4.0/legalcode
+
+## record > description (Abstract)
+
+Unmodified mirror of the preprocessed data of the Tufts fNIRS Mental Workload Dataset, originally hosted at https://tufts.app.box.com/s/1e0831syu1evlmk9zx2pukpl3i32md6r.
+
+Please cite: Huang, Z., Wang, L., Blaney, G., Slaughter, C., McKeon, D., Zhou, Z., Jacob, R., Hughes, M. C. The Tufts fNIRS Mental Workload Dataset & Benchmark for Brain-Computer Interfaces that Generalize. NeurIPS Datasets and Benchmarks Track, 2021.
+
+## record > related identifiers
+
+IsVersionOf DOI 10.5281/zenodo.23635490

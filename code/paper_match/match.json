@@ -1,0 +1,89 @@
+{
+ "nm": "nm000909",
+ "written_utc": "2026-11-08T16:56:44Z",
+ "matched_against": {
+  "repo": "nemarDatasets/nm000909",
+  "branch": "main",
+  "sha": "832680efac1a08451798b3f604d3bbe930647385",
+  "commit_date": "2026-11-06T02:24:04+00:00",
+  "commit_subject": "1.0.1: add sourcedata/ (original release, 3 files), code/ (conversion code 451bba8c48, review, gate), code/qc/ (units, channels)",
+  "cloned_utc": "2026-11-08T15:32:24Z",
+  "method": "fresh git clone --depth 1 --filter=blob:limit=2m of main (text files only), read-only"
+ },
+ "document": {
+  "k": 9,
+  "doi": "10.5281/zenodo.23635491",
+  "title": "[MIRROR] Tufts fNIRS Mental Workload Dataset (whole_data mirror)",
+  "source_kind": "repository record (DataCite / repository API)",
+  "source_url": "https://api.datacite.org/dois/10.5281%2Fzenodo.23635491",
+  "indexed_text": "text/nm000909__9.txt",
+  "kind": "repository-record",
+  "first_author": "Huang, Zhe",
+  "year": 2026,
+  "licence_of_this_copy": "https://creativecommons.org/licenses/by/4.0/legalcode",
+  "plain_text": "text/nm000909.txt",
+  "meta": "text/nm000909.meta.json"
+ },
+ "association": {
+  "verdict": "no-paper",
+  "evidence": [
+   {
+    "what": "data statement",
+    "paper": "Zenodo mirror record of the preprocessed Tufts fNIRS Mental Workload Dataset; cites the NeurIPS 2021 Datasets and Benchmarks paper (no paper text fetched)",
+    "deposit": "ReferencesAndLinks Zenodo 10.5281/zenodo.23635491 and the NeurIPS PDF URL",
+    "quote": "Unmodified mirror of the preprocessed data of the Tufts fNIRS Mental Workload Dataset",
+    "location": "record > description (Abstract)",
+    "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.23635491 [repository record (DataCite / repository API); paper doi:10.5281/zenodo.23635491; record > description (Abstract), paragraph 4 of text/nm000909__9.txt]"
+   },
+   {
+    "what": "N",
+    "paper": "not stated in the record",
+    "deposit": "68 sub-* folders, 2176 epoch runs"
+   },
+   {
+    "what": "task",
+    "paper": "mental workload (n-back) per the dataset name",
+    "deposit": "TaskName nback"
+   },
+   {
+    "what": "device",
+    "paper": "not stated in the record",
+    "deposit": "2 dual-slope sets, 5.2 Hz (atlas ISS Imagent, 690/830)"
+   },
+   {
+    "what": "authors",
+    "paper": "Huang Z., Wang L., Blaney G., Slaughter C., McKeon D., Zhou Z., Jacob R., Hughes M. C.",
+    "deposit": "same eight authors"
+   },
+   {
+    "what": "dates",
+    "paper": "NeurIPS 2021 (cited); mirror 2026",
+    "deposit": "Name '(Huang et al. 2021)'"
+   }
+  ],
+  "note": "the record is a mirror notice with a citation; no study facts in it"
+ },
+ "fields": [],
+ "ethics": {
+  "committee": null,
+  "protocol_number": null,
+  "consent": null
+ },
+ "name_check": {
+  "name": "Forehead frequency-domain fNIRS during n-back working memory tasks in 68 adults (Huang et al. 2021)",
+  "mismatches": [],
+  "note": "no paper matched; name not checked automatically"
+ },
+ "_paperenrich": {
+  "written_by": "paperenrich writer lane (subagent 9150a19c)",
+  "screen": "fnirs_bids.enrich.screen_generated (dataset forbidden tokens)",
+  "withheld_paths": [],
+  "copy_licence": "CC-BY",
+  "quotes": "as matched",
+  "NIRSPlacementScheme_rule": {
+   "class": "none",
+   "why": "no placement facts"
+  },
+  "cap_rule": "no holder fact"
+ }
+}
