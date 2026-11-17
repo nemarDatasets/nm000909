@@ -1,3 +1,6 @@
+1.0.4
+  - Removed the outdated README note saying that original files are not included under sourcedata/; signal data were not changed
+
 1.0.3
   - Paper-match notes: internal tool names removed; no fact, value or verdict changed.
 
