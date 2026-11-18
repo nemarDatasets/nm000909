@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Forehead frequency-domain fNIRS during n-back working memory tasks in 68 adults (Huang et al. 2021)",
-  "description": "This dataset is a BIDS-NIRS (SNIRF) conversion of the preprocessed Tufts fNIRS Mental Workload Dataset, an unmodified mirror of the depositor's preprocessed data; the raw recordings are not included. It contains forehead frequency-domain fNIRS recordings from 68 adults performing n-back working memory tasks. Dual-slope changes in oxy- and deoxyhemoglobin were derived from intensity and phase measurements, band-pass filtered, and split into 16 task blocks per subject, each written as its own run. It is intended for benchmarking brain-computer interfaces that generalize across subjects.",
-  "methods_description": "Data were recorded with an ISS Imagent frequency-domain NIRS instrument (690 and 830 nm, 110 MHz modulation, 5.2 Hz sampling) using two custom linear symmetric dual-slope probes on the forehead. HbO and HbR changes were computed from AC intensity and phase, and band-pass filtered (3rd-order zero-phase Butterworth, 0.001-0.2 Hz). Only the task periods of the n-back blocks were retained.",
+  "description": "Frequency-domain functional near-infrared spectroscopy (fNIRS) recordings from the forehead of 68 adults performing n-back working memory tasks, the Tufts fNIRS Mental Workload Dataset. The release contains preprocessed, band-pass filtered dual-slope oxy- and deoxyhemoglobin changes derived from AC intensity and phase measured at 690 and 830 nm with an ISS Imagent at 5.2 Hz. This copy is a BIDS-NIRS (SNIRF) conversion of the depositor's derivative files, with each n-back block stored as its own run.",
+  "methods_description": "Data were recorded with an ISS Imagent frequency-domain NIRS instrument (690 and 830 nm, 110 MHz modulation, 5.2 Hz sampling) using two custom dual-slope probes on the forehead. Hemoglobin changes were band-pass filtered (3rd-order zero-phase Butterworth, 0.001-0.2 Hz). The depositor's processed files were converted to SNIRF 1.1 without further filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -27,19 +27,22 @@
       "term": "working memory"
     },
     {
-      "term": "n-back task"
+      "term": "n-back"
     },
     {
       "term": "mental workload"
     },
     {
-      "term": "brain-computer interface"
+      "term": "hemoglobin"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "dual-slope"
+    },
+    {
+      "term": "SNIRF"
+    },
+    {
+      "term": "brain-computer interface"
     }
   ],
   "related_identifiers": [
@@ -78,5 +81,5 @@
     ".txt",
     ".zip"
   ],
-  "source_hash": "2a99112d4d3d59066d816732ba9d4bae344cdfbd0687fda18f97d2f4d5ac9edf"
+  "source_hash": "d70379f1fea74e26ae0af5da719e1efd6f7ef98af5d6ef5ba5b1b69c81d9dd36"
 }
