@@ -1,6 +1,6 @@
 # [MIRROR] Tufts fNIRS Mental Workload Dataset (whole_data mirror)
 
-Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
 
 ## Dataset type: derivative
 
