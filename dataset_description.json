@@ -1,5 +1,5 @@
 {
-  "Name": "Forehead frequency-domain fNIRS during n-back working memory tasks in 68 adults (Huang et al. 2021)",
+  "Name": "Tufts fNIRS Mental Workload Dataset",
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "License": "CC-BY-4.0",
@@ -38,5 +38,8 @@
     }
   ],
   "HowToAcknowledge": "Please cite the original data release (see SourceDatasets).",
-  "Version": "1.0.7"
+  "Version": "1.0.7",
+  "EthicsApprovals": [
+    "Tufts University IRB (STUDY00000959)"
+  ]
 }
