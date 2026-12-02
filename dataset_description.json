@@ -1,5 +1,5 @@
 {
-  "Name": "Tufts fNIRS Mental Workload Dataset",
+  "Name": "[MIRROR] Tufts fNIRS Mental Workload Dataset (whole_data mirror)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "License": "CC-BY-4.0",
@@ -33,12 +33,12 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "doi:10.5281/zenodo.23635491",
+      "DOI": "10.5281/zenodo.23635491",
       "URL": "https://zenodo.org/doi/10.5281/zenodo.23635490"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release (see SourceDatasets).",
-  "Version": "1.0.8",
+  "HowToAcknowledge": "Please cite Huang, Zhe, Wang, Liang, Blaney, Giles, Slaughter, Christopher, McKeon, Devon, Zhou, Ziyu, Jacob, Robert, Hughes, Michael C.. \"[MIRROR] Tufts fNIRS Mental Workload Dataset (whole_data mirror)\". https://zenodo.org/doi/10.5281/zenodo.23635490, and this NEMAR deposit.",
+  "Version": "1.0.9",
   "EthicsApprovals": [
     "Tufts University IRB (STUDY00000959)"
   ]

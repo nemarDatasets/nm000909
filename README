@@ -8,6 +8,11 @@ NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SN
 - dataset_description.json therefore says DatasetType "derivative", with this statement in GeneratedBy.
 - Each released epoch (trial segment) is its own run (sidecar RecordingType "epoched"); epochs are separate segments, they were not joined, and the time between them is not in the release.
 
+
+## Citation and contact
+
+Huang, Zhe, Wang, Liang, Blaney, Giles, Slaughter, Christopher, McKeon, Devon, Zhou, Ziyu, Jacob, Robert, Hughes, Michael C.. "[MIRROR] Tufts fNIRS Mental Workload Dataset (whole_data mirror)". https://zenodo.org/doi/10.5281/zenodo.23635490. This deposit is a signal-identical BIDS conversion of that release.
+
 ## Source
 
 - Repository: zenodo (zenodo:23635490)
@@ -17,6 +22,17 @@ NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SN
 - Creators (repository metadata): Huang, Zhe; Wang, Liang; Blaney, Giles; Slaughter, Christopher; McKeon, Devon; Zhou, Ziyu; Jacob, Robert; Hughes, Michael C.
 - Publication year: 2026
 - Licence stated by the source: CC-BY-4.0
+
+
+## Licence and ethics status (2026-12-01)
+
+- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: Tufts University IRB (STUDY00000959).
+
+
+## At a glance
+
+- 68 participant(s); 2176 SNIRF recording(s); task(s): nback; sampling 5.2 Hz (conversion is signal-identical; details in Conversion below).
 
 ## Contents of this copy
 
