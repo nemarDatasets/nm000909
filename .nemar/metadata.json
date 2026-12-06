@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "[MIRROR] Tufts fNIRS Mental Workload Dataset (whole_data mirror)",
-  "description": "A BIDS-NIRS (SNIRF) derivative mirror of the preprocessed release of the Tufts fNIRS Mental Workload Dataset (Huang et al., NeurIPS 2021 Datasets and Benchmarks), a frequency-domain fNIRS collection from 68 participants performing an n-back working memory task. Data were recorded with an ISS Imagent system (690/830 nm) using forehead dual-slope probes at 5.2 Hz. Hemoglobin concentration changes (HbO/HbR) were band-pass filtered by the depositor. Each n-back block is stored as its own run, and the two optical data types (Hb from AC intensity and Hb from phase) are stored as separate runs (acq-intensity and acq-phase) with the same time samples. The raw Imagent recordings are not included. The dataset supports research on brain-computer interfaces and mental workload classification.",
-  "methods_description": "Frequency-domain NIRS was recorded with an ISS Imagent instrument (690 and 830 nm, 110 MHz modulation) using two dual-slope forehead probes, sampled at 5.2 Hz. Dual-slope HbO/HbR changes were computed from intensity and phase and band-pass filtered (3rd-order zero-phase Butterworth, 0.001-0.2 Hz). Participants performed n-back blocks, and the released epochs were converted to SNIRF without further filtering or resampling.",
+  "description": "A BIDS-NIRS (SNIRF 1.1) conversion of the Tufts fNIRS to Mental Workload (fNIRS2MW) dataset, comprising 2,176 n-back runs (about 49.5 hours) from 68 participants. The data are preprocessed dual-slope HbO/HbR changes derived from frequency-domain fNIRS recordings. They are released as a derivative mirror of the depositor's preprocessed files, not raw recordings.",
+  "methods_description": "Dual-slope changes in HbO and HbR were computed from frequency-domain intensity and phase measured with an ISS Imagent (690/830 nm, 110 MHz). Each series was band-pass filtered (3rd-order zero-phase Butterworth, 0.001-0.2 Hz). Only task periods were preprocessed, and each of the 16 n-back blocks (426 samples) is written as its own run.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -24,28 +24,25 @@
       "term": "mental workload"
     },
     {
-      "term": "n-back"
+      "term": "n-back task"
     },
     {
-      "term": "working memory"
+      "term": "functional near-infrared spectroscopy"
     },
     {
-      "term": "brain-computer interface"
+      "term": "hemoglobin"
     },
     {
-      "term": "frequency-domain NIRS"
+      "term": "BIDS-NIRS"
     },
     {
-      "term": "Working Memory",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D008606"
+      "term": "dual-slope"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "frequency-domain"
+    },
+    {
+      "term": "cognitive workload"
     }
   ],
   "related_identifiers": [
@@ -63,11 +60,6 @@
       "identifier": "https://nemar.org/dataset/nm000909",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "10.5281/zenodo.23635490",
-      "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
     }
   ],
   "resource_type_general": "Dataset",
@@ -80,14 +72,12 @@
   ],
   "formats": [
     ".json",
-    ".md",
     ".py",
     ".sh",
     ".snirf",
     ".tsv",
     ".txt",
-    ".yml",
-    ".zip"
+    ".yml"
   ],
-  "source_hash": "364f0d2669b95768c858f81b75c41f7fe3f0d2f6698647759c289ca0064868b6"
+  "source_hash": "258798991492e6eb229f06f3d8bb267f9293311f54193e8c66c0344d661c0afd"
 }
