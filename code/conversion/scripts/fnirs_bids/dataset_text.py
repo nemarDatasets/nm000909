@@ -140,7 +140,7 @@ def description(row, plan, commit, cfg, src_dd=None):
         'ReferencesAndLinks': refs,
         'GeneratedBy': [{'Name': 'fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)',
                          'Version': commit, 'CodeURL': CONVERTER_URL,
-                         'Description': 'Conversion of the public release to BIDS-NIRS for a private NEMAR copy'}],
+                         'Description': 'Conversion of the public release to BIDS-NIRS for a NEMAR BIDS deposit'}],
         'SourceDatasets': [{k: v for k, v in (('DOI', (doi_url(sdoi) or '').replace('https://doi.org/', 'doi:') or None),
                                               ('URL', row.get('url') if known(row.get('url')) else None)) if v}],
     }

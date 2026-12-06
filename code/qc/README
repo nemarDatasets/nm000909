@@ -9,7 +9,7 @@
 - Events: 2176 events in 2176 events.tsv; 0 after the end, 0 before the start; onset units suspect: {}.
 - Declared units are kept as released: a unit is only corrected when the source states it; otherwise "unit as released, not stated".
 
-## Channels (channels.json, recordings.tsv, PNG)
+## Channels (channels.json, recordings.tsv)
 
 - Channels per recording: {"4": 2176}; subjects 68; recordings per subject {"32": 68}.
 - Sources used {"2": 2176}, detectors used {"2": 2176}, S-D pairs {"2": 2176}, wavelengths {"690,830": 2176}.

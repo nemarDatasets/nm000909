@@ -15,7 +15,7 @@
   ],
   "ReferencesAndLinks": [
     "https://doi.org/10.5281/zenodo.23635491",
-    "https://zenodo.org/doi/10.5281/zenodo.23635490",
+    "https://zenodo.org/records/23635491",
     "https://datasets-benchmarks-proceedings.neurips.cc/paper/2021/file/bd686fd640be98efaae0091fa301e613-Paper-round2.pdf",
     "https://tufts-hci-lab.github.io/code_and_datasets/fNIRS2MW.html"
   ],
@@ -34,11 +34,11 @@
   "SourceDatasets": [
     {
       "DOI": "10.5281/zenodo.23635491",
-      "URL": "https://zenodo.org/doi/10.5281/zenodo.23635490"
+      "URL": "https://zenodo.org/records/23635491"
     }
   ],
-  "HowToAcknowledge": "Please cite Huang, Zhe, Wang, Liang, Blaney, Giles, Slaughter, Christopher, McKeon, Devon, Zhou, Ziyu, Jacob, Robert, Hughes, Michael C.. \"[MIRROR] Tufts fNIRS Mental Workload Dataset (whole_data mirror)\". https://zenodo.org/doi/10.5281/zenodo.23635490, and this NEMAR deposit.",
-  "Version": "1.0.9",
+  "HowToAcknowledge": "Please cite \"[MIRROR] Tufts fNIRS Mental Workload Dataset (whole_data mirror)\" (https://zenodo.org/records/23635491).",
+  "Version": "1.0.10",
   "EthicsApprovals": [
     "Tufts University IRB (STUDY00000959)"
   ]

@@ -1,6 +1,0 @@
-Repository record: [MIRROR] Tufts fNIRS Mental Workload Dataset (whole_data mirror)
-DOI: https://doi.org/10.5281/zenodo.23635491
-Journal / year: n/a 2026
-File: 10.5281_zenodo.23635491.txt: plain text of the copy at https://api.datacite.org/dois/10.5281%2Fzenodo.23635491 (n/a); spans flagged by the privacy screen replaced by "[screened]".
-Text licence: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed. Source of the licence statement: text/nm000909.meta.json (licence_of_this_copy); text record text/nm000909.txt; retrieved 2026-11-08T15:32:21Z.
-Please cite the repository record; the licence terms above apply to these files.
