@@ -38,7 +38,7 @@
     }
   ],
   "HowToAcknowledge": "Please cite \"[MIRROR] Tufts fNIRS Mental Workload Dataset (whole_data mirror)\" (https://zenodo.org/records/23635491).",
-  "Version": "1.0.10",
+  "Version": "1.0.11",
   "EthicsApprovals": [
     "Tufts University IRB (STUDY00000959)"
   ]

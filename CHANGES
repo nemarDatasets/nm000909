@@ -1,3 +1,6 @@
+1.0.11 2026-12-15
+  - Update metadata date.
+
 1.0.10 2026-12-06
   - Removed the three oversized diagnostic JSON reports under code/review/ (conv_conversion_report.json, conv_validator.json, loadcheck.json) and sourcedata/whole_data.zip from the release tree while retaining compact code/summary.json and exact Zenodo v1 citation (10.5281/zenodo.23635491, CC-BY-4.0).
   - Version in dataset_description.json set to 1.0.10 (was 1.0.9).
