@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "[MIRROR] Tufts fNIRS Mental Workload Dataset (whole_data mirror)",
-  "description": "A BIDS-NIRS conversion of the Tufts fNIRS to Mental Workload (fNIRS2MW) dataset, covering 68 participants and 2,176 n-back SNIRF runs (about 49.5 hours). The data are preprocessed dual-slope HbO/HbR changes derived from frequency-domain fNIRS recordings. They were converted from the depositor's unmodified Zenodo release of the preprocessed data and support research on mental workload classification.",
-  "methods_description": "Dual-slope changes in HbO and HbR were computed from frequency-domain intensity and phase (ISS Imagent, 690/830 nm, 110 MHz). Each series was band-pass filtered (3rd-order zero-phase Butterworth, 0.001-0.2 Hz). Only task periods were preprocessed, and each of the 16 n-back blocks of 426 samples is written as its own run. The released files were converted to BIDS-NIRS (SNIRF 1.1).",
+  "description": "A BIDS-NIRS conversion of the Tufts fNIRS to Mental Workload (fNIRS2MW) dataset, covering 68 participants and 2,176 n-back SNIRF runs (about 49.5 hours). The data are preprocessed dual-slope changes in HbO/HbR, band-pass filtered, and derived from frequency-domain fNIRS recordings. This is a mirror of the preprocessed release originally described in the NeurIPS 2021 Datasets and Benchmarks track.",
+  "methods_description": "Frequency-domain fNIRS was recorded with an ISS Imagent (690/830 nm, 110 MHz) during n-back mental workload tasks. Dual-slope HbO/HbR changes were computed from intensity and phase and band-pass filtered (3rd-order zero-phase Butterworth, 0.001-0.2 Hz). Only task periods were preprocessed, and each of the 16 n-back blocks is written as its own run.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -24,24 +24,18 @@
       "term": "mental workload"
     },
     {
-      "term": "n-back"
+      "term": "n-back task"
     },
     {
       "term": "hemoglobin"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
       "term": "BIDS-NIRS"
     },
     {
-      "term": "dual-slope"
-    },
-    {
-      "term": "frequency-domain NIRS"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -78,5 +72,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "c19be538db68f78ff7cd8c38fc15995acd1e7962d1a54c020facfa22083beeeb"
+  "source_hash": "36463622da9e8d530abc6043699dd2b71668bed87bf721368a6cfab68bb0a67c"
 }
