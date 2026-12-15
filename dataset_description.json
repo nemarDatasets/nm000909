@@ -34,7 +34,8 @@
   "SourceDatasets": [
     {
       "DOI": "10.5281/zenodo.23635491",
-      "URL": "https://zenodo.org/records/23635491"
+      "URL": "https://zenodo.org/records/23635491",
+      "Version": "1"
     }
   ],
   "HowToAcknowledge": "Please cite \"[MIRROR] Tufts fNIRS Mental Workload Dataset (whole_data mirror)\" (https://zenodo.org/records/23635491).",
