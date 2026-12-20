@@ -10,7 +10,7 @@ Config shape::
       "sampling_frequency": {"value": 10.0, ...}, "device": {"value": "NIRx NIRSport2", ...}, ...
     }
 
-Confidence classes (lane facts): stated (the release itself), paper (associated paper/supplement),
+Confidence classes (release evidence): stated (the release itself), paper (associated paper/supplement),
 device-spec (manufacturer specification of the model named by the release or paper), software-convention (documented
 export convention of the software that wrote the files), derived-from-data (an unambiguous test on the data).
 Facts never change data values: wavelengths fill the probe of hemoglobin-only files, an MNE-readable Hb unit becomes the
@@ -59,7 +59,7 @@ GAP_UNIT_CLAUSE = (r'(the )?(Hb |concentration |signal )?unit( of the released v
 
 
 def merge_file(cfg, pid, facts_dir=None):
-    """Merge facts_configs/<id>.json (lane facts; kept apart from configs/ so the two lanes do not edit one file):
+    """Merge facts_configs/<id>.json (release evidence; kept apart from configs/ so the two lanes do not edit one file):
     {"facts": {...}, "config": {extra converter keys, e.g. hbt_separate_block}}. A key already in the dataset config
     with another value is an error; an equal value is fine."""
     fp = os.path.join(facts_dir or FACTS_DIR, f'{pid}.json')
@@ -101,7 +101,7 @@ def merge_file(cfg, pid, facts_dir=None):
     return cfg
 
 
-_LOCAL_PATH = re.compile(r'/voyager/\S+|/Users/\S+')
+_LOCAL_PATH = re.compile(r'(/[A-Za-z0-9_.-]+)+(/[A-Za-z0-9_.-]+)+')
 
 
 def clean(text):

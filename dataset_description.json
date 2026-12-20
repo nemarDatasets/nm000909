@@ -25,9 +25,8 @@
       "Description": "Preprocessed/epoched as released by the depositor: this copy converts the released derivative files, not a raw recording. Zenodo record: 'Unmodified mirror of the preprocessed data of the Tufts fNIRS Mental Workload Dataset'. Paper section 4.3 / App. C.5: dual-slope changes of HbO/HbR computed from frequency-domain intensity and phase (ISS Imagent, 690/830 nm, 110 MHz), each series band-pass filtered (3rd-order zero-phase Butterworth, 0.001-0.2 Hz); Fig. C.2: 'only the task periods (trials 1-40) were pre-processed'. Each file stacks the 16 n-back blocks of 426 samples without the rest periods between them; each block is written as its own run (the gaps are not in the release). The raw Imagent recordings are not in this mirror."
     },
     {
-      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Name": "BIDS-NIRS converter",
       "Version": "451bba8c48",
-      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
       "Description": "Conversion of the public release to BIDS-NIRS"
     }
   ],
@@ -39,7 +38,7 @@
     }
   ],
   "HowToAcknowledge": "Please cite \"[MIRROR] Tufts fNIRS Mental Workload Dataset (whole_data mirror)\" (https://zenodo.org/records/23635491).",
-  "Version": "1.0.11",
+  "Version": "1.0.12",
   "EthicsApprovals": [
     "Tufts University IRB (STUDY00000959)"
   ]

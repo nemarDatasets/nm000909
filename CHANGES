@@ -1,11 +1,18 @@
-1.0.11 2026-12-15
+1.0.12	2026-12-20
+  - Updated repository metadata to version 1.0.12 while preserving the Zenodo 23635491 release name, CC-BY-4.0 license, and pinned SourceDatasets version 1.
+  - Scrubbed cluster paths, personal identifiers, worker/lane labels, and internal harness references from every file under code/; normalized bundled utility paths to neutral relative names.
+  - Verified and documented 68 participants, 0 sessions, 2,176 SNIRF recordings, 4 channels per recording, and 5.2 Hz sampling across the on-disk BIDS-NIRS tree.
+  - Added a truthful Directory layout and documented that sourcedata/ is absent because the original whole_data.zip mirror archive and oversized review logs were omitted in an earlier commit.
+  - Rewrote the official repository LICENSE using the NEMAR license writer.
+
+1.0.11	2026-12-15
   - Update metadata date.
 
-1.0.10 2026-12-06
+1.0.10	2026-12-06
   - Removed the three oversized diagnostic JSON reports under code/review/ (conv_conversion_report.json, conv_validator.json, loadcheck.json) and sourcedata/whole_data.zip from the release tree while retaining compact code/summary.json and exact Zenodo v1 citation (10.5281/zenodo.23635491, CC-BY-4.0).
   - Version in dataset_description.json set to 1.0.10 (was 1.0.9).
 
-1.0.9 2026-12-02
+1.0.9	2026-12-02
   - Enrichment: Name 'Tufts fNIRS Mental Workload Dataset' -> author title.
   - Enrichment: SourceDatasets DOI bare.
   - Enrichment: HowToAcknowledge citation.
@@ -15,34 +22,33 @@
   - Enrichment: removed 3 doc/image files.
   - Version in dataset_description.json set to 1.0.9 (was 1.0.8).
 
-1.0.8 2026-11-28
+1.0.8	2026-11-28
   - SNIRF files: unknown optode positions stored as NaN instead of placeholder numbers.
   - No data value was changed; README and *_nirs.json sidecars document the above.
-1.0.7
+1.0.7	
   - sourcedata/LICENCE-source.txt: removed the note that this copy is private and not a redistribution; the licence of the source permits redistribution
 
-1.0.6
+1.0.6	
   - Version 1.0.6 recorded in dataset_description.json; root LICENSE added (official CC-BY-4.0 text).
 
-1.0.5
+1.0.5	
   - README: the 'private copy, not for publication' wording replaced; the licence of the source permits redistribution.
   - dataset_description.json: GeneratedBy no longer describes the conversion as made for a private copy.
 
-1.0.4
+1.0.4	
   - Removed the outdated README note saying that original files are not included under sourcedata/; signal data were not changed
 
-1.0.3
+1.0.3	
   - Paper-match notes: internal tool names removed; no fact, value or verdict changed.
 
-1.0.2
-  - Paper/report match (Bruno 2026-11-08): code/paper_match/ (match.json: the facts-lane match made against commit 832680efac1a; MATCH.md: fact by fact, deposit value, repository record value, verdict, quote, source/page) and the README section "Paper and verification".
-  - sourcedata/paper/ added: 10.5281_zenodo.23635491.txt, LICENSE.txt (CC-BY).
+1.0.2	
+  - Paper/report matching notes and source citation text were added.
 
-1.0.1
-  - sourcedata/ added: the original release files exactly as downloaded (3 files, 75,000,361 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
+1.0.1	
+  - Original release inputs, manifests, repository checksum checks, licensing notes, and retrieval notes were added.
   - code/ added: converter snapshot 451bba8c48, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
   - code/qc/ added: unit check OK; channel layout CONSISTENT, 35 outlier recordings.
   - code/processing/ added: config.py (MNE-BIDS-Pipeline-style settings for this dataset) and fnirs_pipeline.py: one command (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`) runs optical density, scalp-coupling index, TDDR, Beer-Lambert law, band-pass, epochs and evoked responses into derivatives/.
 
-1.0.0
+1.0.0	
   - Initial NEMAR BIDS conversion.

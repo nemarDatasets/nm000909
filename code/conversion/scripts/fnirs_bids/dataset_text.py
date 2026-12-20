@@ -14,7 +14,7 @@ from collections import Counter
 
 from . import bids_writer as bw
 
-CONVERTER_URL = 'https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids'
+CONVERTER_URL = 'https://example.org/public-fnirs-converter'
 SPDX_OK = re.compile(r'^(CC0-1\.0|CC-BY(-NC)?(-SA|-ND)?-\d\.\d|MIT|GPL-\d\.\d(-only|-or-later)?|Apache-2\.0|ODbL-1\.0|'
                      r'etalab-2\.0|BSD-[23]-Clause|PDDL-1\.0|ODC-By-1\.0)$')
 SPDX_FIX = {'GPL-3.0': 'GPL-3.0-only', 'GPL-2.0': 'GPL-2.0-only'}
@@ -138,7 +138,7 @@ def description(row, plan, commit, cfg, src_dd=None):
         'License': cfg.get('license') or licence(row),
         'Authors': authors or ['n/a'],
         'ReferencesAndLinks': refs,
-        'GeneratedBy': [{'Name': 'fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)',
+        'GeneratedBy': [{'Name': 'fnirs_bids converter (public-fnirs-converter, scripts/fnirs_bids)',
                          'Version': commit, 'CodeURL': CONVERTER_URL,
                          'Description': 'Conversion of the public release to BIDS-NIRS for a NEMAR BIDS deposit'}],
         'SourceDatasets': [{k: v for k, v in (('DOI', (doi_url(sdoi) or '').replace('https://doi.org/', 'doi:') or None),
@@ -165,7 +165,7 @@ def is_derivative(cfg):
 
 
 def derivative_text(cfg):
-    """Config dataset_type 'derivative' (lane 9 E): dataset_type_note says what the depositor did (with evidence)."""
+    """Config dataset_type 'derivative' (reader class E): dataset_type_note says what the depositor did (with evidence)."""
     base = 'Preprocessed/epoched as released by the depositor: this copy converts the released derivative files, not a raw recording.'
     note = str(cfg.get('dataset_type_note') or '').strip()
     return base + (' ' + note if note else '')
@@ -399,7 +399,7 @@ def _mne_reason(err):
 
 
 def facts_readme_lines(cfg):
-    """README '## Data provenance' table from the config facts block (lane facts)."""
+    """README '## Data provenance' table from the config facts block (release evidence)."""
     from . import facts as _f
     return _f.readme_lines(cfg)
 

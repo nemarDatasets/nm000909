@@ -13,7 +13,7 @@ import sys
 import tarfile
 import zipfile
 
-PYLIB = '<workspace>'
+PYLIB = 'DATA_DIR'
 ARCH_RX = re.compile(r'(?i)\.(zip|7z|rar|tar|tgz|tar\.gz|tar\.bz2|tbz2|tar\.xz|txz)$')
 
 

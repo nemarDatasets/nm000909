@@ -1,10 +1,10 @@
 """Convert one census fNIRS dataset to BIDS-NIRS (BIDS 1.10).
 
-Usage (inside a Voyager Job):
+Usage (inside a conversion environment):
   python -m fnirs_bids.convert --id <plan id> --out <bids dir> --work <work dir> [--config configs/<id>.json]
          [--commit <sha>] [--limit N]
 
-Inputs: R6/plan/plan.tsv row, census row (fnirs_datasets_papers.csv) and the census measure record listing every
+Inputs: RELEASE_ROOT/plan/plan.tsv row, census row (fnirs_datasets_papers.csv) and the census measure record listing every
 recording (virtual path, format, fingerprint). The download tree is read-only; archive members are staged in --work.
 Outputs: the BIDS tree; <work>/conversion_report.json (per-recording round-trip, events and channel checks);
 <work>/forbidden_tokens.txt (pseudonymised source codes for the privacy screen, mode 600, never deposited).
@@ -46,10 +46,10 @@ from .snirf_io import (apply_type_override, read_snirf, read_snirf_all_blocks, s
                        write_snirf)
 from .stage import Stager
 
-R5 = '<workspace>'
-R6 = '<workspace>'
-CENSUS = f'{R5}/census/fnirs_datasets_papers.csv'
-RECDIR = f'{R5}/census/measure3/rec'
+SOURCE_ROOT = 'DATA_DIR'
+RELEASE_ROOT = 'DATA_DIR'
+CENSUS = f'{SOURCE_ROOT}/census/fnirs_datasets_papers.csv'
+RECDIR = f'{SOURCE_ROOT}/census/measure3/rec'
 FORMAT_PRIORITY = ['snirf', 'nirs', 'nirx']
 CENSUS_WHY = {'shimadzu_txt': r'Time\(sec\)', 'hitachi_csv': r'Sampling Period', 'nirskit_mat': r'(?i)nirs_?data\.',
               'homer_mat': r'Homer', 'shimadzu_omm': r'(?i)omm recording file'}
@@ -93,7 +93,7 @@ def apply_row_override(row, cfg):
 
 
 def load_plan(pid):
-    for r in csv.DictReader(open(f'{R6}/plan/plan.tsv', encoding='utf-8'), delimiter='\t'):
+    for r in csv.DictReader(open(f'{RELEASE_ROOT}/plan/plan.tsv', encoding='utf-8'), delimiter='\t'):
         if r['id'] == pid:
             return r
     raise KeyError(pid)
@@ -335,7 +335,7 @@ class Labeler:
 
 
 def census_subject_fn():
-    sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'fnirs500'))
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'converter_lib'))
     try:
         from census import subject_from_path
         return lambda p: subject_from_path(p)[0]
@@ -894,7 +894,7 @@ def prepare(src, cfg, vpath):
         src = exclude_hbt(src, cfg.get('exclude_hbt_evidence', ''))
     if cfg.get('hbt_separate_block'):
         src = hbt_separate_block(src, cfg.get('hbt_separate_block_evidence', ''))
-    src = facts_mod.apply_recording(src, cfg)   # facts.hb_unit (lane facts): SNIRF dataUnit or path-length note
+    src = facts_mod.apply_recording(src, cfg)   # facts.hb_unit (release evidence): SNIRF dataUnit or path-length note
     return fix_length_unit(src, cfg)
 
 
@@ -1030,7 +1030,7 @@ def main(argv=None):
     row = load_row(plan['cid'])
     cfg = json.load(open(a.config)) if a.config and os.path.exists(a.config) else {}
     facts_mod.merge_file(cfg, a.id)
-    facts_mod.apply_config(cfg)   # facts block (lane facts): wavelengths with provenance; validates every fact
+    facts_mod.apply_config(cfg)   # facts block (release evidence): wavelengths with provenance; validates every fact
     row = apply_row_override(row, cfg)
     if not cfg.get('wavelengths'):
         # device wavelengths stated by the source metadata or the paper (census fields): hemoglobin-only exports
@@ -1107,7 +1107,7 @@ def main(argv=None):
     root = (plan.get('local_path') if plan.get('local_path') and os.path.isdir(plan['local_path']) else row['local_path'])
     st = Stager(root, a.work)
     if cfg.get('epochs'):
-        # epoch-only release (lane 9 E): every epoch (trial segment) of a file is its own planned recording -> its own
+        # epoch-only release (reader class E): every epoch (trial segment) of a file is its own planned recording -> its own
         # run; segments are never concatenated
         recs = expand_epochs(recs, cfg, lambda v: st.resolve_many([v])[v])
     if cfg.get('nirstoolbox'):

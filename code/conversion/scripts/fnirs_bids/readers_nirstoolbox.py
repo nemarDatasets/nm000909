@@ -26,7 +26,7 @@ import numpy as np
 from .model import CW_AMPLITUDE, PROCESSED, Channel, Recording, Stim
 
 MATIO_PATH = os.environ.get('FNIRS_MATIO_PATH',
-                            '<workspace>')
+                            'DATA_DIR')
 _CACHE = {}
 _HB = {'hbo': 'HbO', 'hbr': 'HbR', 'hbt': 'HbT'}
 

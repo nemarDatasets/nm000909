@@ -1,4 +1,4 @@
-"""Epoch-only releases (lane 9 E): files that hold separate trial segments, not one continuous recording.
+"""Epoch-only releases (reader class E): files that hold separate trial segments, not one continuous recording.
 
 Each epoch (segment) becomes its own BIDS run; segments are never concatenated and no continuity between them is
 invented. The planner calls epoch_keys(path, ecfg) once per release file to list its epochs, then read_epoch(path,

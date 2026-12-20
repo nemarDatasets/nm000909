@@ -2,7 +2,7 @@
  "id": "zenodo_23635490",
  "cid": "zenodo:23635490",
  "decision": "convert",
- "reason": "goal300 new",
+ "reason": "new discovery workflow",
  "family": "csv",
  "fam_order": "1",
  "hours": "",
@@ -13,6 +13,6 @@
  "size_gb": "",
  "n_files": "",
  "bids_compliant": "no",
- "local_path": "<workspace>",
+ "local_path": "DATA_DIR",
  "title": "[MIRROR] Tufts fNIRS Mental Workload Dataset (whole_data mirror)"
 }

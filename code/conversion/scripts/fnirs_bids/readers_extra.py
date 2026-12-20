@@ -1,4 +1,4 @@
-"""Readers for releases whose signals are neither one table per file nor a vendor format already covered (lane 7 code E).
+"""Readers for releases whose signals are neither one table per file nor a vendor format already covered (workflow 7 code E).
 
 * read_arrays(path, cfg)  MATLAB / NumPy .npz containers holding the signals as separate arrays (one per wavelength or
   Hb kind, or one channel x time array with a names array). Config block `arrays`:

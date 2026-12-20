@@ -3,8 +3,8 @@ nirs.core.Data MCOS objects, one planned recording per object with labels read f
 readers_nirstoolbox, reader `nirstoolbox` / block `ntb`, which selects elements by a description regex).
 
 scipy.io cannot read MATLAB class objects (MCOS); the file is read with mat-io (`matio.load_from_mat`, PyPI mat-io). The
-mat-io install dir is found from the environment variable FNIRS_MATIO_PATH (a `pip install --target` dir) or the goal300
-lane dir below; mat-io is imported only when a file is read.
+mat-io install dir is found from the environment variable FNIRS_MATIO_PATH (a `pip install --target` dir) or the the source workflow
+directory below; mat-io is imported only when a file is read.
 
 nirs.core.Data properties used: data [time x channel], time [time x 1] (s), probe.link (table source / detector / type;
 type = wavelength in nm for raw or optical-density data, 'hbo' / 'hbr' / 'hbt' for hemoglobin), probe.optodes or
@@ -40,7 +40,7 @@ import numpy as np
 from .model import CW_AMPLITUDE, PROCESSED, Channel, Recording, Stim
 
 MATIO_DIRS = [os.environ.get('FNIRS_MATIO_PATH', ''),
-              '<workspace>']
+              'DATA_DIR']
 _CACHE: dict = {}
 HB = {'hbo': 'HbO', 'hbr': 'HbR', 'hbt': 'HbT'}
 

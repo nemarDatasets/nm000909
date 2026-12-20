@@ -1,7 +1,7 @@
 {
  "id": "zenodo_23635490",
  "qc_version": "qc-1",
- "tree": "<workspace>",
+ "tree": "DATA_DIR",
  "n_recordings": 2176,
  "n_read": 2176,
  "read_errors": [],
