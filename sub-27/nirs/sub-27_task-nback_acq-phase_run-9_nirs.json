@@ -6,63 +6,6 @@
   "NIRSDetectorOptodeCount": 2,
   "RecordingDuration": 81.9231,
   "RecordingType": "epoched",
-  "FactsProvenance": {
-    "wavelengths": {
-      "Value": [
-        690.0,
-        830.0
-      ],
-      "Confidence": "paper",
-      "Source": "Huang et al., The Tufts fNIRS Mental Workload Dataset & Benchmark for Brain-Computer Interfaces that Generalize, NeurIPS 2021 Datasets and Benchmarks Track, section 4.3 (https://datasets-benchmarks-proceedings.neurips.cc/paper/2021/file/bd686fd640be98efaae0091fa301e613-Paper-round2.pdf)",
-      "Quote": "Raw FD-NIRS measurements contain temporal traces of alternating-current intensity (I; units: 1/mm2) and changes in phase (phi; units: rad) at two wavelengths (690 and 830 nm), using a 110 MHz modulation frequency."
-    },
-    "hb_unit": {
-      "Value": "uM",
-      "Confidence": "stated",
-      "Source": "dataset website named by the Zenodo record's source (https://tufts-hci-lab.github.io/code_and_datasets/fNIRS2MW.html); paper section 4.3",
-      "Quote": "The units of each measurement are (change in) micro-moles of (oxy-/deoxy-)hemoglobin per liter of tissue. -- paper: 'we can recover time traces of dynamic changes in oxyhemoglobin (dHbO; units: umol/L) and deoxyhemoglobin (dHbR; units: umol/L)'",
-      "Note": "magnitude check (derived-from-data, sub_14 and sub_21): HbO columns within -2.9 ... 3.2, HbR within -1.2 ... 1.04, i.e. micromolar-scale changes"
-    },
-    "sampling_frequency": {
-      "Value": 5.2,
-      "Confidence": "stated",
-      "Source": "dataset website (https://tufts-hci-lab.github.io/code_and_datasets/fNIRS2MW.html); paper section 4.3",
-      "Quote": "All measurements are recorded at a regular sampling rate of 5.2 Hz.",
-      "Note": "the csv files have no time column; every n-back block holds 426 samples (all 68 files x 16 blocks), 426 / 5.2 = 81.9 s, consistent with the stated 80-s block of 40 two-second trials"
-    },
-    "device": {
-      "Value": "ISS Imagent frequency-domain NIRS, two custom linear symmetric dual-slope forehead probes",
-      "Confidence": "paper",
-      "Source": "paper section 4.3 and App. C.2 (URL above)",
-      "Quote": "We used an Imagent frequency-domain (FD) NIRS instrument manufactured by ISS (Champaign, IL, USA). Two custom probes (right and left) were secured to the subject's forehead via a removable headband (Fig. 1a, C.1). The probe used a recent linear symmetric dual-slope (DS) sensor design"
-    },
-    "channel_kinds": {
-      "Value": "dual-slope HbO and HbR changes per probe (AB, CD), each from AC intensity (I) and from phase (PHI); band-pass filtered 0.001-0.2 Hz",
-      "Confidence": "stated",
-      "Source": "dataset website (column legend) and paper section 4.3 / App. C.5",
-      "Quote": "There are 8 measurement columns ... AB_I_O, AB_PHI_O, AB_I_DO, AB_PHI_DO CD_I_O, CD_PHI_O, CD_I_DO, CD_PHI_DO ... which sensor location on the forehead was used (AB or CD) which optical measurement type was used (I = intensity, PHI= phase) -- paper: 'each univariate time-series was bandpass filtered using a 3rd-order zero-phase Butterworth filter, retaining 0.001-0.2 Hz'"
-    },
-    "layout": {
-      "Value": "2 dual-slope sets (AB, CD) written as pseudo pairs S1_D1 and S2_D2; no optode positions",
-      "Confidence": "paper",
-      "Source": "paper App. C.2, Figure C.1",
-      "Quote": "Figure C.1: Left: Schematic of functional near-infrared spectroscopy probe. Sources labeled S; detectors labeled D. (S1 D1 D2 S2; 25MM 10MM 25MM)",
-      "Note": "the release does not say which of AB/CD is the left or right probe"
-    },
-    "path_length": {
-      "Value": {
-        "sd_distance_mm": [
-          25,
-          35
-        ],
-        "dpf": null
-      },
-      "Confidence": "paper",
-      "Source": "paper App. C.2 Figure C.1 and App. C.5",
-      "Quote": "S1 D1 D2 S2 with 25 mm, 10 mm, 25 mm spacing; 'an absolute absorption coefficient of mu_a = 0.01 1/mm and an absolute reduced scattering coefficient of mu_s' = 1 1/mm were assumed for each wavelength'",
-      "Note": "dual-slope: the Hb changes come from the slope over the short (25 mm) and long (35 mm) source-detector distances, not from a DPF"
-    }
-  },
   "EpochLength": 81.9231,
   "SNIRFContainerNotes": "Optode positions are stored as NaN in the SNIRF probe: the conversion kept only positions stored inside the original recording files, and these carried none (earlier versions of these files held zeros, which are not positions). Positions kept elsewhere in the original release (for example probe or layout files) may still be recovered."
 }
