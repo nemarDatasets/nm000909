@@ -4,9 +4,9 @@ MNE-BIDS-Pipeline (https://mne.tools/mne-bids-pipeline) only accepts ch_types me
 This script runs the standard MNE fNIRS chain with the same config conventions (bids_root, deriv_root, subjects, sessions,
 task, conditions, epochs_tmin/tmax, baseline, l_freq/h_freq, reject) and writes BIDS derivatives:
 
-  per recording : mne_bids.read_raw_bids -> (raw intensity) optical density -> scalp-coupling index (bad if < sci_threshold)
+  per recording : read SNIRF directly for HbO/HbR, otherwise mne_bids.read_raw_bids -> (raw intensity) optical density -> scalp-coupling index (bad if < sci_threshold)
                   -> TDDR motion correction (optional) -> modified Beer-Lambert law (ppf) -> optional short-channel regression
-                  -> band-pass l_freq..h_freq -> events from events.tsv (annotations) -> epochs -> evoked per condition
+                  -> band-pass l_freq..h_freq -> events from recording annotations -> epochs -> evoked per condition
   outputs       : <deriv_root>/sub-*/[ses-*/]nirs/*_proc-haemo_raw.fif, *_epo.fif, *_ave.fif, *_qc.json; group summary.json
 
 usage: python fnirs_pipeline.py --config code/processing/config.py [--steps all|preprocess|epochs] [--n-jobs N]
@@ -62,7 +62,12 @@ def process(bp, cfg, steps):
                                         temporal_derivative_distribution_repair)
     mne.set_log_level('ERROR')
     qc = {'file': os.path.relpath(str(bp.fpath), cfg['bids_root'])}
-    raw = mne_bids.read_raw_bids(bp, verbose=False)
+    # Some MNE-BIDS versions replace SNIRF HbO/HbR types with misc.
+    # These files already contain the block marker and concentration units.
+    if cfg['hb_already']:
+        raw = mne.io.read_raw_snirf(bp.fpath, verbose=False)
+    else:
+        raw = mne_bids.read_raw_bids(bp, verbose=False)
     raw.load_data()
     types = set(raw.get_channel_types())
     qc['input_types'] = sorted(types)

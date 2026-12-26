@@ -3,7 +3,9 @@
 The SNIRF files already contain HbO and HbR changes. The runner skips optical
 density conversion, scalp coupling estimation, motion repair and the
 Beer-Lambert transform for these inputs. The acquisition labels describe
-how the original authors calculated the concentrations.
+how the original authors calculated the concentrations. The example uses
+MNE's SNIRF reader for these files to retain the HbO and HbR channel types
+and the embedded block marker. MNE-BIDS handles file selection.
 
 Run from a working copy of the dataset with MNE, MNE-BIDS and h5py installed.
 
