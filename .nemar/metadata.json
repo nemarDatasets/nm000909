@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "[MIRROR] Tufts fNIRS Mental Workload Dataset (whole_data mirror)",
-  "description": "A BIDS-NIRS conversion of the preprocessed Tufts fNIRS Mental Workload Dataset, in which participants performed an n-back working memory task. It contains 2,176 SNIRF recordings from 68 participants, each with 4 channels sampled at 5.2 Hz. The recordings are dual-slope changes in HbO/HbR, derived from frequency-domain intensity and phase measured with an ISS Imagent and band-pass filtered. It is a derivative mirror of the Zenodo release and does not include the raw recordings.",
-  "methods_description": "Frequency-domain fNIRS was recorded with an ISS Imagent (690/830 nm, 110 MHz modulation). Dual-slope changes in HbO and HbR were computed from intensity and phase. Each series was band-pass filtered (3rd-order zero-phase Butterworth, 0.001-0.2 Hz). Only task periods were preprocessed, and each of the 16 n-back blocks of 426 samples is written as its own run.",
+  "description": "Preprocessed forehead fNIRS recordings from 68 participants performing an n-back working memory task at 0-, 1-, 2- and 3-back loads, with 16 task blocks per participant. The data are a BIDS-NIRS conversion of a Zenodo mirror of the Tufts fNIRS Mental Workload Dataset. They contain dual-slope oxyhemoglobin and deoxyhemoglobin changes, band-pass filtered and epoched per block, and are intended for brain-computer interface and mental workload decoding research.",
+  "methods_description": "Data were recorded with an ISS Imagent frequency-domain fNIRS system (690/830 nm, 110 MHz) at 5.2 Hz from forehead probes. Dual-slope HbO/HbR changes were computed from intensity and phase and band-pass filtered (3rd-order zero-phase Butterworth, 0.001-0.2 Hz). Only task periods were retained, giving 16 n-back blocks of 426 samples per participant, each written as its own run.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -33,10 +33,10 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D008570"
     },
     {
-      "term": "hemoglobin"
+      "term": "brain-computer interface"
     },
     {
-      "term": "BIDS-NIRS"
+      "term": "hemoglobin"
     }
   ],
   "related_identifiers": [
@@ -75,5 +75,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "b7de8faa3a1e73793920dace30cdc6f57d2d45cc9bfcd2dfe73826eb1c987646"
+  "source_hash": "0513c290614ab9a676b1fd9b047cef9349fb1604bd8d051ec0a2a6f0ea8aa46b"
 }
