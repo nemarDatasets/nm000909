@@ -1,3 +1,9 @@
+1.0.13	2026-12-26
+  - Restored two empty phase sidecars and documented the ISS Imagent and probe layout.
+  - Clarified the paired acquisitions, task duration, event labels and participant dictionary.
+  - Added the study's approval statement and linked the Zenodo v1 source and study methods.
+  - Completed earlier release dates from Git history and regenerated the NeuralReport quality summary.
+
 1.0.12	2026-12-20
   - Updated repository metadata to version 1.0.12 while preserving the Zenodo 23635491 release name, CC-BY-4.0 license, and pinned SourceDatasets version 1.
   - Scrubbed cluster paths, personal identifiers, worker/lane labels, and internal harness references from every file under code/; normalized bundled utility paths to neutral relative names.
@@ -25,30 +31,30 @@
 1.0.8	2026-11-28
   - SNIRF files: unknown optode positions stored as NaN instead of placeholder numbers.
   - No data value was changed; README and *_nirs.json sidecars document the above.
-1.0.7	
+1.0.7	2026-11-18
   - sourcedata/LICENCE-source.txt: removed the note that this copy is private and not a redistribution; the licence of the source permits redistribution
 
-1.0.6	
+1.0.6	2026-11-18
   - Version 1.0.6 recorded in dataset_description.json; root LICENSE added (official CC-BY-4.0 text).
 
-1.0.5	
+1.0.5	2026-11-18
   - README: the 'curated copy, not for publication' wording replaced; the licence of the source permits redistribution.
   - dataset_description.json: GeneratedBy no longer describes the conversion as made for a curated copy.
 
-1.0.4	
+1.0.4	2026-11-17
   - Removed the outdated README note saying that original files are not included under sourcedata/; signal data were not changed
 
-1.0.3	
+1.0.3	2026-11-13
   - Paper-match notes: internal tool names removed; no fact, value or verdict changed.
 
-1.0.2	
+1.0.2	2026-11-09
   - Paper/report matching notes and source citation text were added.
 
-1.0.1	
+1.0.1	2026-11-06
   - Original release inputs, manifests, repository checksum checks, licensing notes, and retrieval notes were added.
   - code/ added: converter snapshot 451bba8c48, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
   - code/qc/ added: unit check OK; channel layout CONSISTENT, 35 outlier recordings.
   - code/processing/ added: config.py (MNE-BIDS-Pipeline-style settings for this dataset) and fnirs_pipeline.py: one command (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`) runs optical density, scalp-coupling index, TDDR, Beer-Lambert law, band-pass, epochs and evoked responses into derivatives/.
 
-1.0.0	
+1.0.0	2026-11-06
   - Initial NEMAR BIDS conversion.

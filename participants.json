@@ -1,5 +1,5 @@
 {
   "participant_id": {
-    "Description": "BIDS subject label (source code kept when it is a plain code; otherwise replaced by p### to avoid identifying names)"
+    "Description": "Unique BIDS label for a participant in the n-back experiment."
   }
 }

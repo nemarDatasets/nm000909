@@ -1,16 +1,23 @@
 {
+  "Description": "One marker per block identifies the n-back condition.",
   "onset": {
-    "Description": "Onset of the event relative to the first sample of the SNIRF time vector (SNIRF stim onsets minus time[0])",
+    "Description": "Start of the task block relative to the first sample.",
     "Units": "s"
   },
   "duration": {
-    "Description": "Duration of the event; n/a when the source marks onsets only",
+    "Description": "Duration of the sampled task block.",
     "Units": "s"
   },
   "trial_type": {
-    "Description": "Condition / stimulus name as stored in the source file (SNIRF stim name, Homer CondNames or condition index, NIRx trigger code)"
+    "Description": "Working memory load of the n-back block.",
+    "Levels": {
+      "0-back": "0-back condition",
+      "1-back": "1-back condition",
+      "2-back": "2-back condition",
+      "3-back": "3-back condition"
+    }
   },
   "value": {
-    "Description": "Stimulus amplitude / marker value as stored in the source file"
+    "Description": "SNIRF stimulus marker, set to 1 for each block."
   }
 }

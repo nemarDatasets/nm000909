@@ -1,0 +1,14 @@
+{
+  "TaskName": "nback",
+  "SamplingFrequency": 5.2,
+  "NIRSChannelCount": 4,
+  "NIRSSourceOptodeCount": 2,
+  "NIRSDetectorOptodeCount": 2,
+  "RecordingDuration": 81.9231,
+  "RecordingType": "epoched",
+  "EpochLength": 81.9231,
+  "SNIRFContainerNotes": "S1_D1 and S2_D2 represent dual-slope probe measurements AB and CD. Optode coordinates are unavailable and stored as NaN.",
+  "Manufacturer": "ISS",
+  "ManufacturersModelName": "Imagent",
+  "Description": "Hemoglobin changes derived from phase during one n-back block."
+}

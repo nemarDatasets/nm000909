@@ -7,5 +7,8 @@
   "RecordingDuration": 81.9231,
   "RecordingType": "epoched",
   "EpochLength": 81.9231,
-  "SNIRFContainerNotes": "Optode positions are stored as NaN in the SNIRF probe: the conversion kept only positions stored inside the original recording files, and these carried none (earlier versions of these files held zeros, which are not positions). Positions kept elsewhere in the original release (for example probe or layout files) may still be recovered."
+  "SNIRFContainerNotes": "S1_D1 and S2_D2 represent dual-slope probe measurements AB and CD. Optode coordinates are unavailable and stored as NaN.",
+  "Manufacturer": "ISS",
+  "ManufacturersModelName": "Imagent",
+  "Description": "Hemoglobin changes derived from phase during one n-back block."
 }
