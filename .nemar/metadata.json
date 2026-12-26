@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "[MIRROR] Tufts fNIRS Mental Workload Dataset (whole_data mirror)",
-  "description": "A BIDS-NIRS derivative of preprocessed forehead fNIRS recordings from 68 participants performing an n-back working memory task at 0-, 1-, 2- and 3-back loads. Each participant contributed 16 task blocks of dual-slope oxy- and deoxyhemoglobin changes, sampled at 5.2 Hz and band-pass filtered. It mirrors the Tufts fNIRS Mental Workload Dataset for developing brain-computer interfaces that generalize across participants.",
-  "methods_description": "Data were recorded with an ISS Imagent frequency-domain fNIRS system (690/830 nm, 110 MHz modulation) on the forehead. Dual-slope changes in HbO and HbR were computed from intensity and phase. Each series was band-pass filtered (3rd-order zero-phase Butterworth, 0.001-0.2 Hz). Only task periods were preprocessed, giving 16 blocks of 426 samples per participant, each stored as its own run.",
+  "description": "A BIDS-NIRS derivative of preprocessed forehead fNIRS recordings from 68 participants performing an n-back working memory task at 0-, 1-, 2- and 3-back loads. Each participant contributed 16 task blocks of dual-slope oxy- and deoxyhemoglobin changes sampled at 5.2 Hz. The dataset mirrors the Tufts fNIRS Mental Workload Dataset released to support brain-computer interfaces that generalize across participants.",
+  "methods_description": "Data were recorded with an ISS Imagent frequency-domain system (690/830 nm, 110 MHz modulation) on the forehead. Dual-slope hemoglobin changes were computed from intensity and phase, then band-pass filtered (3rd-order zero-phase Butterworth, 0.001-0.2 Hz). Each of the 16 n-back blocks has 426 samples, and rest periods are excluded.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -36,10 +36,10 @@
       "term": "brain-computer interface"
     },
     {
-      "term": "dual-slope"
+      "term": "hemoglobin"
     },
     {
-      "term": "hemoglobin"
+      "term": "dual-slope"
     }
   ],
   "related_identifiers": [
@@ -78,5 +78,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "c29d45b4c3428fa87c690f14280d4a2a432e69a284c43117c7b6276e3b2d966b"
+  "source_hash": "7713fca144585fbcc803159fa3d5098409b8e4192754c4a608823a0bad29dc27"
 }
