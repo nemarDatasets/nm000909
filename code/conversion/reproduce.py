@@ -1,4 +1,4 @@
-"""Run fnirs_bids.convert with the bundled census inputs and sourcedata/ as the release root (release workflow)."""
+"""Run fnirs_bids.convert with the bundled census inputs and the supplied source directory as the release root (release workflow)."""
 import argparse, json, os, sys
 ap = argparse.ArgumentParser()
 for k in ('--id', '--source', '--inputs', '--out', '--work', '--config', '--commit'):
@@ -19,7 +19,9 @@ def reroot(x):
         return {k: reroot(v) for k, v in x.items()}
     return x
 plan = reroot(plan); row = reroot(row)
-meas = reroot(json.load(open(os.path.join(a.inputs, 'census_measure.json'))))
+# The epochs reader lists whole_data.zip via list_archive_members.
+# Discover recordings at runtime without storing participant filenames.
+meas = {'recordings': []}
 C.load_plan = lambda pid: plan
 C.load_row = lambda cid: row
 C.load_measure = lambda cid: meas

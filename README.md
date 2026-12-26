@@ -8,6 +8,10 @@ This BIDS-NIRS derivative contains preprocessed forehead fNIRS measurements from
 
 Zhe Huang, Liang Wang, Giles Blaney, Christopher Slaughter, Devon McKeon, Ziyu Zhou, Robert Jacob and Michael C. Hughes. [The Tufts fNIRS Mental Workload Dataset & Benchmark for Brain-Computer Interfaces that Generalize](https://datasets-benchmarks-proceedings.neurips.cc/paper_files/paper/2021/file/bd686fd640be98efaae0091fa301e613-Paper-round2.pdf). NeurIPS Datasets and Benchmarks, 2021.
 
+## Directory layout
+
+The 2176 SNIRF recordings are in `sub-*/nirs/` alongside their NIRS sidecars, channels and events tables. There are no session directories. Each file has 4 channels. The participant list and data dictionaries are at the dataset root. The conversion scripts in `code/conversion/` enumerate the CSV files from a separately supplied whole_data.zip. Quality reports are under `derivatives/neuralreport/`.
+
 ## Reading the recordings
 
 - `task-nback` identifies the working memory task. Each run represents one block in source order. The event table specifies the load as 0-back, 1-back, 2-back or 3-back. Each condition occurs in 272 blocks across participants.

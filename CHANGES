@@ -1,3 +1,7 @@
+1.0.14	2026-12-26
+  - Documented the BIDS directory layout and file counts.
+  - Switched conversion to archive discovery so the source file inventory is no longer bundled.
+
 1.0.13	2026-12-26
   - Restored two empty phase sidecars and documented the ISS Imagent and probe layout.
   - Clarified the paired acquisitions, task duration, event labels and participant dictionary.
