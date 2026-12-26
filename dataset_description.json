@@ -38,7 +38,7 @@
     }
   ],
   "HowToAcknowledge": "Cite Huang et al. (2021), The Tufts fNIRS Mental Workload Dataset & Benchmark for Brain-Computer Interfaces that Generalize, and the Zenodo v1 mirror (https://doi.org/10.5281/zenodo.23635491).",
-  "Version": "1.0.16",
+  "Version": "1.0.17",
   "EthicsApprovals": [
     "Procedures to collect data were approved by Tufts institution's IRB, and our deidentified dataset was approved for public release (STUDY00000959)."
   ]

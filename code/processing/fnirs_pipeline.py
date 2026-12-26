@@ -66,6 +66,8 @@ def process(bp, cfg, steps):
     # These files already contain the block marker and concentration units.
     if cfg['hb_already']:
         raw = mne.io.read_raw_snirf(bp.fpath, verbose=False)
+        # Unknown dates in these recordings can yield a synthetic reader default.
+        raw.set_meas_date(None)
     else:
         raw = mne_bids.read_raw_bids(bp, verbose=False)
     raw.load_data()
@@ -98,7 +100,8 @@ def process(bp, cfg, steps):
         except ImportError:
             qc['short_channel_regression'] = 'skipped (mne_nirs not installed)'
     h = cfg['h_freq'] if cfg['h_freq'] is None or cfg['h_freq'] < raw.info['sfreq'] / 2 * 0.8 else raw.info['sfreq'] / 2 * 0.8
-    raw = raw.filter(cfg['l_freq'], h, picks='fnirs', verbose=False)
+    if cfg['l_freq'] is not None or h is not None:
+        raw = raw.filter(cfg['l_freq'], h, picks='fnirs', verbose=False)
     out = bp.copy().update(root=cfg['deriv_root'], check=False)
     os.makedirs(os.path.dirname(str(out.fpath)), exist_ok=True)
     stem = str(out.fpath).replace('_nirs.snirf', '')

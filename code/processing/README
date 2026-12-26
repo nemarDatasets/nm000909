@@ -11,8 +11,10 @@ Run from a working copy of the dataset with MNE, MNE-BIDS and h5py installed.
 
     python code/processing/fnirs_pipeline.py --config code/processing/config.py
 
-The example applies an additional bandpass filter and selects the first
+The example keeps the source filtering and selects the first
 15 seconds from the block marker without baseline correction. Adjust the
-filter and epoch settings for the intended analysis. The recording starts
+epoch settings for the intended analysis. A second filter is disabled
+because long kernels can extend beyond the available block. The runner
+clears any placeholder date assigned by the reader. The recording starts
 at the marker, so a negative epoch start would discard the only event.
 Outputs go to derivatives/fnirs-pipeline/ in the working copy.
