@@ -1,3 +1,9 @@
+1.0.15	2026-12-26
+  - Regenerated NeuralReport for all 2,176 SNIRF files.
+  - Pinned the converter inputs and generated source citation to Zenodo v1 (10.5281/zenodo.23635491).
+  - Linked the compact conversion summary and clarified the scope of the omitted diagnostic logs.
+  - Aligned the optional processing example with the block onset and the absence of a pre-block baseline.
+
 1.0.14	2026-12-26
   - Documented the BIDS directory layout and file counts.
   - Switched conversion to archive discovery so the source file inventory is no longer bundled.
