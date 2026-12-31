@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "[MIRROR] Tufts fNIRS Mental Workload Dataset (whole_data mirror)",
-  "description": "A BIDS-NIRS derivative of preprocessed forehead fNIRS recordings from 68 participants performing an n-back working memory task at 0-, 1-, 2- and 3-back loads. Each participant contributed 16 task blocks of dual-slope oxy- and deoxyhemoglobin changes sampled at 5.2 Hz. The dataset mirrors the Tufts fNIRS Mental Workload Dataset released to support brain-computer interfaces that generalize across participants.",
-  "methods_description": "Data were recorded with an ISS Imagent frequency-domain system (690/830 nm, 110 MHz modulation) on the forehead. Dual-slope hemoglobin changes were computed from intensity and phase, then band-pass filtered (3rd-order zero-phase Butterworth, 0.001-0.2 Hz). Each of the 16 n-back blocks has 426 samples, and rest periods are excluded.",
+  "description": "A BIDS-NIRS derivative of preprocessed forehead fNIRS recordings from 68 participants performing an n-back working memory task with 0-, 1-, 2- and 3-back loads. The source study reports 87 participants who completed the protocol; this mirror includes the 68 selected for analysis by the original authors and omits the 19 excluded. Each participant contributed 16 task blocks, stored as SNIRF files with dual-slope oxy- and deoxyhemoglobin changes sampled at 5.2 Hz and band-pass filtered. It mirrors the Tufts fNIRS Mental Workload Dataset released for benchmarking generalizable brain-computer interfaces.",
+  "methods_description": "Data were recorded with an ISS Imagent frequency-domain system (690/830 nm, 110 MHz, 5.2 Hz sampling). Dual-slope hemoglobin changes were derived from intensity and phase, then band-pass filtered (0.001-0.2 Hz, 3rd-order zero-phase Butterworth). Only task periods were preprocessed, and each of the 16 n-back blocks per participant (426 samples) is stored as its own run.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -24,13 +24,15 @@
       "term": "mental workload"
     },
     {
-      "term": "n-back task"
+      "term": "n-back"
     },
     {
       "term": "Memory, Short-Term",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D008570"
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH"
     },
     {
       "term": "brain-computer interface"
@@ -39,7 +41,10 @@
       "term": "hemoglobin"
     },
     {
-      "term": "dual-slope"
+      "term": "near-infrared spectroscopy"
+    },
+    {
+      "term": "working memory"
     }
   ],
   "related_identifiers": [
@@ -65,7 +70,7 @@
     "nirs"
   ],
   "sizes": [
-    "71.53 MB (3 files)"
+    "36 B (1 files)"
   ],
   "formats": [
     ".html",
@@ -78,5 +83,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "7713fca144585fbcc803159fa3d5098409b8e4192754c4a608823a0bad29dc27"
+  "source_hash": "750ea7003a1e6a5cf34bb307434eca13ceeff44a4e5b472e9b133c80490f2b96"
 }
