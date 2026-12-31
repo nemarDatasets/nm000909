@@ -41,5 +41,6 @@
   "Version": "1.0.17",
   "EthicsApprovals": [
     "Procedures to collect data were approved by Tufts institution's IRB, and our deidentified dataset was approved for public release (STUDY00000959)."
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm000909"
 }
