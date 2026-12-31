@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm000909-blue)](https://doi.org/10.82901/nemar.nm000909)
+
 # [MIRROR] Tufts fNIRS Mental Workload Dataset (whole_data mirror)
 
 This BIDS-NIRS derivative contains preprocessed forehead fNIRS measurements from 68 participants performing an n-back working memory task. Each participant contributed 16 task blocks. The conversion covers all 68 participant CSV files in the Zenodo mirror of whole_data.zip. The release excludes the original ZIP and the three large conversion, validation and loading logs. [The compact summary](code/summary.json) gives aggregate conversion counts. The paper reports 87 participants who completed the protocol. The mirror covers the 68 selected for analysis and omits the 19 excluded by the authors. Raw optical signals and intervening rest periods are outside the mirror's scope.
